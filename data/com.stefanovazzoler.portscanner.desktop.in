@@ -4,5 +4,5 @@ Exec=portscanner
 Icon=com.stefanovazzoler.portscanner
 Terminal=false
 Type=Application
-Categories=GTK;
+Categories=Network;GTK;
 StartupNotify=true

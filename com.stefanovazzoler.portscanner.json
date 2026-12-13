@@ -1,7 +1,7 @@
 {
     "app-id" : "com.stefanovazzoler.portscanner",
     "runtime" : "org.gnome.Platform",
-    "runtime-version" : "3.38",
+    "runtime-version" : "48",
     "sdk" : "org.gnome.Sdk",
     "command" : "portscanner",
     "finish-args" : [
@@ -28,8 +28,8 @@
             "buildsystem" : "meson",
             "sources" : [
                 {
-                    "type" : "git",
-                    "url" : "file:///home/svazzoler/Documents/Playground/PortScanner"
+                    "type" : "dir",
+                    "path" : "."
                 }
             ]
         }

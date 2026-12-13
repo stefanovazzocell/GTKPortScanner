@@ -1,8 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<component type="desktop">
-	<id>com.stefanovazzoler.portscanner.desktop</id>
+<component type="desktop-application">
+	<id>com.stefanovazzoler.portscanner</id>
+	<launchable type="desktop-id">com.stefanovazzoler.portscanner.desktop</launchable>
 	<metadata_license>CC0-1.0</metadata_license>
 	<project_license>GPL-3.0-or-later</project_license>
+	<name>Port Scanner</name>
+	<summary>Scan TCP and UDP ports on a network host</summary>
+	<developer id="com.stefanovazzoler">
+		<name>Stefano Vazzoler</name>
+	</developer>
+	<url type="homepage">https://github.com/stefanovazzocell/GTKPortScanner</url>
+	<content_rating type="oars-1.1" />
 	<description>
+		<p>Port Scanner is a lightweight GTK 3 desktop utility for scanning TCP and UDP port ranges on local or remote hosts.</p>
+		<p>It supports fast scanning, optional active probing with banner grabbing and service detection, and filtering to show only open ports.</p>
 	</description>
+	<releases>
+		<release version="0.2.0" date="2026-12-12" />
+	</releases>
 </component>
